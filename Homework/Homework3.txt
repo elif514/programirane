@@ -1,0 +1,33 @@
+string word = Console.ReadLine() ?? string.Empty;
+int n = int.Parse(Console.ReadLine() ?? "0");
+
+string result = string.Empty;
+
+for (int i = 0; i < n; i++)
+{
+    if (i > 0)
+    {
+        result += " - ";
+    }
+    result += word;
+}
+
+Console.WriteLine(result);
+
+
+
+string words = Console.ReadLine() ?? string.Empty;
+int num = int.Parse(Console.ReadLine() ?? "0");
+
+StringBuilder sb = new StringBuilder();
+
+for (int i = 0; i < n; i++)
+{
+    if (i > 0)
+    {
+        sb.Append(" - ");
+    }
+    sb.Append(word);
+}
+
+Console.WriteLine(sb.ToString());
